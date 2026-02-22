@@ -71,7 +71,7 @@ educational analytics scenarios.
 
 ### Clone Repository
 
-git clone https://github.com/yourusername/eduinsight-dashboard.git cd
+git clone https://github.com/kunal12062002/Kunal_titarmare_9834885903 cd
 eduinsight-dashboard
 
 ### Install Dependencies
