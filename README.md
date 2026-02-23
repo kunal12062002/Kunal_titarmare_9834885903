@@ -77,7 +77,7 @@ Run dashboard:
 streamlit run App.py
 
 Open:
-http://localhost:8501
+https://eduinsight.streamlit.app/
 
 ---
 
