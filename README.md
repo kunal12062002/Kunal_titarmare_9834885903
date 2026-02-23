@@ -1,175 +1,142 @@
-# 📊 EduInsight --- Student Analytics Dashboard
 
-EduInsight is an **AI-Powered Student Analytics Dashboard** developed
-using **Python, Streamlit, and Plotly** to analyze academic performance,
-attendance behavior, teacher effectiveness, and digital learning
-engagement.
+# 📊 EduInsight — AI Powered Student Analytics Platform
 
-This project demonstrates an **end-to-end Data Analytics & Business
-Intelligence workflow** --- from dataset creation to interactive
-decision-making dashboards.
+EduInsight is an **Educational Analytics Dashboard** built using **Python, Streamlit, Pandas, and Plotly**.
 
-------------------------------------------------------------------------
+The platform transforms raw academic data into interactive decision intelligence, enabling institutions, administrators, and educators to monitor performance, identify risks, and generate AI-driven academic insights.
+
+---
 
 ## 🚀 Project Overview
 
-EduInsight enables educational institutions to make **data-driven
-academic decisions** through:
+EduInsight enables:
+- 📈 Executive Academic Monitoring
+- 🎓 Student Performance Intelligence
+- 👩‍🏫 Teacher Effectiveness Analysis
+- ⚠️ Attendance & Risk Identification
+- 💻 Digital Learning Analytics
+- 🤖 AI Insights Generation
 
--   📈 Student Performance Monitoring
--   👩‍🏫 Teacher Effectiveness Analysis
--   ⚠️ Attendance & Risk Identification
--   💻 Digital Learning Analytics
--   🤖 AI-Generated Insights
+---
 
-------------------------------------------------------------------------
+## 🧠 Analytics Workflow
 
-## 🧠 Project Workflow
+Dataset → Data Processing → KPI Engineering → Interactive Dashboard → AI Insights
 
-Dataset Generation → Data Processing → KPI Engineering → Interactive
-Dashboard → AI Insights
-
-------------------------------------------------------------------------
-
-## 📂 Project Structure
-
-EduInsight/ │ ├── App.py \# Streamlit Dashboard Application ├──
-generate_dataset_clean.py \# Synthetic Dataset Generator ├──
-student_scores.csv \# Generated Dataset ├── requirements.txt \# Project
-Dependencies └── README.md \# Project Documentation
-
-------------------------------------------------------------------------
-
-## 📊 Dataset Description
-
-The dataset is **synthetically generated** to simulate real-world
-educational analytics scenarios.
-
-### Key Features
-
-  Column                Description
-  --------------------- ------------------------------
-  date                  Academic record date
-  student_id            Unique student identifier
-  teacher               Assigned teacher
-  section               Classroom section
-  subject               Subject name
-  gender                Student gender
-  study_hours           Daily study duration
-  score                 Academic score (0--100)
-  attendance            Present / Late / Absent
-  late_minutes          Late arrival duration
-  lms_login_count       Learning platform engagement
-  ai_tool_usage         AI learning tool usage
-  teaching_experience   Teacher experience level
-  attrition             Student risk flag
-  score_category        Performance band
-
-------------------------------------------------------------------------
-
-## ⚙️ Installation Guide
-
-### Clone Repository
-
-git clone https://github.com/kunal12062002/Kunal_titarmare_9834885903 cd
-eduinsight-dashboard
-
-### Install Dependencies
-
-pip install -r requirements.txt
-
-### Generate Dataset
-
-python Dataset.py
-
-### Run Dashboard
-
-streamlit run App.py
-
-Open browser: http://localhost:8501
-
-------------------------------------------------------------------------
+---
 
 ## 🔐 Login Credentials
 
-Username: admin\
+Username: admin  
 Password: 123
 
-------------------------------------------------------------------------
+---
 
-## 📊 Dashboard Modules
+## 📂 Project Structure
 
-### 🏫 Executive Overview
+EduInsight/
+│
+├── App.py
+├── student_scores.csv
+├── Dataset.py
+├── requirements.txt
+└── README.md
 
--   KPI Monitoring
--   Performance Trends
--   Attendance Metrics
+---
 
-### 🎓 Student Analytics
+## 📊 Dataset Description
 
--   Study Hours vs Performance
--   Subject Performance Analysis
--   Score Distribution
+Synthetic dataset simulating real educational analytics.
 
-### 👩‍🏫 Teacher Analytics
+Columns:
+- date
+- student_id
+- teacher
+- section
+- subject
+- gender
+- study_hours
+- score
+- attendance
+- lms_login_count
+- ai_tool_usage
+- teaching_experience
+- attrition
 
--   Teacher Comparison Dashboard
--   Experience vs Performance Insights
+---
 
-### ⚠️ Attendance & Risk Analytics
+## ⚙️ Installation
 
--   Attendance Tracking
--   High-Risk Student Identification
+Clone repository:
+git clone https://github.com/kunal12062002/Kunal_titarmare_9834885903
 
-### 💻 Digital Learning Analytics
+Install requirements:
+pip install -r requirements.txt
 
--   AI Tool Adoption Analysis
--   LMS Engagement Insights
+Run dashboard:
+streamlit run App.py
 
-### 🤖 AI Insights
+Open:
+http://localhost:8501
 
--   Automated Institutional Recommendations
--   Data-Driven Academic Suggestions
+---
 
-------------------------------------------------------------------------
+## 🎛 Dashboard Modules
 
-## 🛠️ Tech Stack
+### Executive Overview
+- KPI monitoring
+- Performance trends
 
--   Python
--   Streamlit
--   Pandas
--   Plotly
--   NumPy
+### Student Analytics
+- Score distribution
+- Subject performance
+- Heatmaps & top students
 
-------------------------------------------------------------------------
+### Teacher Analytics
+- Teacher comparison
+- Experience vs performance
 
-## 🎯 Key Skills Demonstrated
+### Attendance & Risk
+- Attendance tracking
+- Risk students monitoring
 
--   Data Analytics
--   Dashboard Development
--   KPI Design
--   Business Intelligence
--   Data Visualization
--   Synthetic Data Engineering
--   Analytical Storytelling
--   Decision Intelligence
+### Digital Learning
+- AI usage analysis
+- LMS engagement impact
 
-------------------------------------------------------------------------
+### AI Insights
+- Automated institutional insights
+
+---
+
+## 🛠 Tech Stack
+
+Python | Streamlit | Pandas | Plotly | Business Intelligence
+
+---
+
+## 💼 Skills Demonstrated
+
+- Data Analytics
+- Dashboard Development
+- KPI Engineering
+- Data Visualization
+- Decision Intelligence
+
+---
 
 ## 🌍 Future Enhancements
 
--   Machine Learning Risk Prediction
--   AI Chat Assistant
--   Role-Based Authentication
--   Cloud Deployment
--   Real Database Integration
--   Real-Time Data Pipeline
+- ML Risk Prediction
+- AI Chat Assistant
+- Cloud Deployment
+- Real-time Analytics
+- Database Integration
 
-------------------------------------------------------------------------
+---
 
 ## 👨‍💻 Author
 
-**Kunal**\
-MBA --- Finance & Business Analytics\
-Data Analytics Enthusiast
-# Kunal_titarmare_9834885903
+Kunal Titarmare  
+MBA — Finance & Business Analytics  
+Data Analyst | Business Analyst 
